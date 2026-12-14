@@ -7,6 +7,7 @@
 | Name | Score | Weighted score | Late days | Final score |
 |---|---:|---:|---:|---:|
 | Евгения Костина | [100](./DL4ES-HW01-score-breakdown.md#евгения-костина) | 100 | 0 | **100** |
+| Полина Швец | [100](./DL4ES-HW01-score-breakdown.md#полина-швец) | 100 | 0 | **100** |
 | Дарья Кириченко | [88](./DL4ES-HW01-score-breakdown.md#дарья-кириченко) | 88 | 0 | **88** |
 | Игорь Бетке | [87](./DL4ES-HW01-score-breakdown.md#игорь-бетке) | 87 | 0 | **87** |
 | Ульяна Брюханцева | [93](./DL4ES-HW01-score-breakdown.md#ульяна-брюханцева) | 93 | 1 | **86,59** |
