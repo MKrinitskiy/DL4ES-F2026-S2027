@@ -7,3 +7,4 @@
 | Name | Score | Weighted score | Late days | Final score |
 |---|---:|---:|---:|---:|
 | Вера Булавинова | [88](./DL4ES-HW02-score-breakdown.md#вера-булавинова) | 88 | 0 | **88** |
+| Дарья Кириченко | [87](./DL4ES-HW02-score-breakdown.md#дарья-кириченко) | 87 | 0 | **87** |
