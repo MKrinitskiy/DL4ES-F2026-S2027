@@ -7,3 +7,4 @@
 | Name | Score | Weighted score | Late days | Final score |
 |---|---:|---:|---:|---:|
 | Костина, М03-604 | [100](./DL4ES-HW01-score-breakdown.md#костина-м03-604) | 100 | 0 | **100** |
+| Игорь Бетке | [87](./DL4ES-HW01-score-breakdown.md#игорь-бетке) | 87 | 0 | **87** |
