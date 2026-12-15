@@ -7,8 +7,11 @@ Deep Learning for Earth Sciences F2026-S2027 by [Mikhail Krinitskiy](https://sai
 
 [Правила распространения источников](./resources_policy.md)<br />
 
+## Результаты за I семестр
 
+[Сводная таблица баллов, допусков и зачётов](./leaderboard_1semester.md)
 
+За два домашних задания можно набрать до 200 баллов. Для допуска к зачёту нужно не менее 50 баллов, для автоматического зачёта — не менее 150.
 
 -------
 
@@ -30,6 +33,7 @@ Deep Learning for Earth Sciences F2026-S2027 by [Mikhail Krinitskiy](https://sai
 | Лекция  11 | 01.12.2026 | Задачи обработки последовательностей.<br />Рекуррентные ячейки: RNN, LSTM. | [материалы](https://github.com/MKrinitskiy/DL4ES-F2026-S2027/blob/main/Lect11/)<br />[видеозапись](https://ml4es.ru/links/2026-12-01-DL4ES2026-Lect11) |
 | ДЗ №2 | 01.12.2026<br />Дедлайн - 15.12.2026 | Реализация автоматического вычисления градиентов искусственных нейронных сетей на примере многослойной нелинейной полносвязной ИНС | [Описание](https://github.com/MKrinitskiy/DL4ES-F2026-S2027/blob/main/HW02/HW02.ipynb)<br />[Таблица достижений](https://github.com/MKrinitskiy/DL4ES-F2026-S2027/blob/main/HW02/leaderboard.md) |
 | Занятие 12 | 08.12.2026 | Flipped class: Мониторинг обучения нейросетей с помощью Tensorboard | [материалы 2025г. для подготовки - ч.1](https://github.com/MKrinitskiy/DL4ES-F2025-S2026/tree/main/Lect06)<br />[видеозапись - ч.1](https://ml4es.ru/links/2025-10-21-DL4ES2025-Lect06)<br />[материалы 2025 г. для подготовки - ч.2](https://github.com/MKrinitskiy/DL4ES-F2025-S2026/tree/main/Lect07)<br />[видеозапись - ч.2](https://ml4es.ru/links/2025-11-11-DL4ES2025-Lect07)<br />[материалы 2025 г. для подготовки - ч.3](https://github.com/MKrinitskiy/DL4ES-F2025-S2026/tree/main/Lect08)<br />[видеозапись - ч.3](https://ml4es.ru/links/2025-11-18-DL4ES2025-Lect08) |
+| **Итоги I семестра** | | Баллы за ДЗ № 1 и № 2, допуск к зачёту и автозачёт | [Сводная таблица](./leaderboard_1semester.md) |
 
 
 ### Рекомендуемая литература
